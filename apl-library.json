@@ -1,0 +1,20 @@
+{
+  "name": "odooghost",
+  "package": "odooghost",
+  "version": "1.0.0",
+  "title": "مكتبة odooghost للغة APL",
+  "description": "مكتبة odooghost للغة APL. كلمات عربية للغة APL تلف حزمة odooghost.",
+  "entry": "odooghost_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "odooghost"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "odooghost"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-odooghost"
+}
